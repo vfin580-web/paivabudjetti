@@ -2,7 +2,11 @@
 
 Paljonko tilillä olevasta rahasta voi käyttää päivässä, kun laskut ja pieni vararahasto otetaan ensin huomioon?
 
-[Laske päiväbudjettisi selaimessa](https://rovnybudget.com/kuukausibudjetti?lang=fi#paivabudjetti) tai kokeile alla olevaa JavaScript-esimerkkiä omalla koneellasi. Esimerkki toimii ilman verkkoyhteyttä eikä tarvitse ulkoisia kirjastoja.
+**Laske päiväbudjettisi selaimessa**
+
+[rovnybudget.com/kuukausibudjetti](https://rovnybudget.com/kuukausibudjetti?lang=fi#paivabudjetti)
+
+Voit myös kokeilla alla olevaa JavaScript-esimerkkiä omalla koneellasi. Esimerkki toimii ilman verkkoyhteyttä eikä tarvitse ulkoisia kirjastoja.
 
 ## Esimerkki
 
